@@ -1,3 +1,4 @@
+import Mention from './Mention';
 import React, { useEffect, useState } from 'react';
 import { Linking, Modal, Pressable, ScrollView, Text, View } from 'react-native';
 import { C, S } from '../theme';
@@ -33,6 +34,7 @@ export default function FicheModal(p: { fiche: Fiche | null; onClose: () => void
           </Pressable>
         </View>
         <ScrollView contentContainerStyle={S.content}>
+          <Mention />
           <Text style={S.h1}>{titreFiche(f)}</Text>
           <Text style={S.hint}>{f.kind === 'societe' ? 'Fiche société' : 'Fiche professionnel'}</Text>
 
