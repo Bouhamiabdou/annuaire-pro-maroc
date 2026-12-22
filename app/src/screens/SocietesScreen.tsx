@@ -1,3 +1,4 @@
+import Mention from '../components/Mention';
 import React, { useState } from 'react';
 import { Platform, ScrollView, Text, TextInput, View } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
@@ -88,6 +89,7 @@ export default function SocietesScreen({ onOpen }: { onOpen: (f: Fiche) => void 
 
   return (
     <ScrollView style={S.screen} contentContainerStyle={S.content} keyboardShouldPersistTaps="handled">
+      <Mention />
       <Text style={S.h1}>Sociétés</Text>
       <Text style={S.hint}>Photographiez un ticket ou saisissez un identifiant : l'application ouvre la fiche dans les annuaires.</Text>
 
